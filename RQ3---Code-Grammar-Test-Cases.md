@@ -28,7 +28,6 @@
 |eu,uwot,fabio,altcoinprices_78|72                           |0                |83,55 %                                      |3,76 %                       |
 |fr,mobdev,goblim_11|26                           |0                |98,32 %                                      |0,40 %                       |
 |github,vatsal,easyweatherdemo_11|2                            |0                |100,00 %                                     |0,00 %                       |
-|info,metadude,android,bitsundbaeume,schedule_51|                             |                 |                                             |                             |
 |it,mn,salvi,linuxDayOSM_6|8                            |0                |81,99 %                                      |2,00 %                       |
 |me,blog,korn123,easydiary_136|427                          |0                |80,02 %                                      |4,36 %                       |
 |me,kuehle,carreport_79|388                          |0                |44,12 %                                      |1,74 %                       |
