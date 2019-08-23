@@ -1,0 +1,52 @@
+|App|Avg, Input Size              |St Dev Input Size|Avg, Relative Code Coverage                  |St Dev Relative Code Coverage|
+|---|-----------------------------|-----------------|---------------------------------------------|-----------------------------|
+|android,nachiketa,ebookdownloader_4|126                          |0                |67,49 %                                      |19,03 %                      |
+|be,digitalia,fosdem_1600162|76                           |0                |86,32 %                                      |1,35 %                       |
+|cc,echonet,coolmicapp_10|34                           |0                |89,25 %                                      |3,05 %                       |
+|ch,bailu,aat_18|12                           |0                |64,99 %                                      |6,66 %                       |
+|ch,fixme,status_21|12                           |0                |96,12 %                                      |0,31 %                       |
+|cl,coders,faketraveler_6|5                            |0                |88,73 %                                      |3,15 %                       |
+|com,adam,aslfms_48|1                            |0                |14,27 %                                      |0,00 %                       |
+|com,alaskalinuxuser,justcraigslist_10|57                           |0                |84,31 %                                      |3,36 %                       |
+|com,ames,books_7|1                            |0                |63,71 %                                      |0,00 %                       |
+|com,aptasystems,dicewarepasswordgenerator_9|14                           |0                |98,15 %                                      |0,21 %                       |
+|com,bmco,cratesiounofficial_6|13                           |0                |59,10 %                                      |1,10 %                       |
+|com,dougkeen,bart_33|232                          |0                |65,19 %                                      |21,81 %                      |
+|com,gabm,fancyplaces_9|9                            |1                |95,06 %                                      |2,36 %                       |
+|com,ilm,sandwich_35|3                            |0                |61,07 %                                      |0,00 %                       |
+|com,kgurgul,cpuinfo_40200|26                           |0                |98,83 %                                      |0,20 %                       |
+|com,vlath,beheexplorer_20064|813                          |0                |83,17 %                                      |6,65 %                       |
+|com,vlille,checker_723|32                           |1                |96,18 %                                      |1,86 %                       |
+|com,workingagenda,democracydroid_43|72                           |0                |78,31 %                                      |3,04 %                       |
+|cz,jiriskorpil,amixerwebui_8|6                            |0                |100,00 %                                     |0,00 %                       |
+|de,grobox,liberario_113|124                          |0                |55,23 %                                      |6,04 %                       |
+|de,koelle,christian,trickytripper_23|6                            |0                |39,07 %                                      |1,96 %                       |
+|de,thecode,android,tazreader_3090203|48                           |0                |62,20 %                                      |2,62 %                       |
+|de,vibora,viborafeed_28|37                           |0                |89,75 %                                      |4,94 %                       |
+|edu,cmu,cs,speech,tts,flite_4|23                           |0                |88,31 %                                      |5,72 %                       |
+|eu,siacs,conversations,legacy_258|34                           |0                |94,82 %                                      |0,51 %                       |
+|eu,uwot,fabio,altcoinprices_78|72                           |0                |83,55 %                                      |3,76 %                       |
+|fr,mobdev,goblim_11|26                           |0                |98,32 %                                      |0,40 %                       |
+|github,vatsal,easyweatherdemo_11|2                            |0                |100,00 %                                     |0,00 %                       |
+|info,metadude,android,bitsundbaeume,schedule_51|                             |                 |                                             |                             |
+|it,mn,salvi,linuxDayOSM_6|8                            |0                |81,99 %                                      |2,00 %                       |
+|me,blog,korn123,easydiary_136|427                          |0                |80,02 %                                      |4,36 %                       |
+|me,kuehle,carreport_79|388                          |0                |44,12 %                                      |1,74 %                       |
+|mobi,boilr,boilr_9|124                          |0                |71,62 %                                      |4,95 %                       |
+|net,justdave,nwsweatheralertswidget_10|25                           |1                |97,93 %                                      |2,72 %                       |
+|net,sf,times_37|83                           |0                |87,84 %                                      |2,83 %                       |
+|net,usikkert,kouchat,android_16|28                           |1                |97,53 %                                      |0,62 %                       |
+|org,asdtm,fas_3|245                          |0                |92,45 %                                      |1,38 %                       |
+|org,asdtm,goodweather_13|89                           |4                |81,53 %                                      |7,76 %                       |
+|org,coolreader_2091|125                          |0                |46,50 %                                      |0,64 %                       |
+|org,fdroid,fdroid_1007002|78                           |0                |91,38 %                                      |2,26 %                       |
+|org,fossasia,openevent_101|93                           |0                |90,43 %                                      |8,33 %                       |
+|org,jamienicol,episodes_12|20                           |0                |96,87 %                                      |0,79 %                       |
+|org,quantumbadger,redreader_87|195                          |0                |74,93 %                                      |8,76 %                       |
+|org,schabi,newpipe_730|199                          |12               |84,89 %                                      |1,41 %                       |
+|org,thosp,yourlocalweather_123|89                           |0                |39,63 %                                      |15,18 %                      |
+|org,totschnig,myexpenses_369|649                          |0                |72,94 %                                      |3,64 %                       |
+|Avg|106                          |0                |78,54 %                                      |3,77 %                       |
+|Min|1                            |0                |14,27 %                                      |0,00 %                       |
+|Max|813                          |12               |100,00 %                                     |21,81 %                      |
+|Sum|4782                         |20               |                                             |                             |
